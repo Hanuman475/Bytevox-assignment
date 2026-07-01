@@ -1,0 +1,163 @@
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans";
+  margin: 0;
+  background: #0b1220;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px 48px;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #111b33;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.label {
+  font-size: 12px;
+  color: rgba(229, 231, 235, 0.7);
+  margin-bottom: 6px;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.sub {
+  font-size: 13px;
+  color: rgba(229, 231, 235, 0.8);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  grid-template-rows: auto auto;
+  gap: 12px;
+}
+
+.panel {
+  background: #0f1931;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.panel:nth-child(2) {
+  grid-column: 2;
+}
+
+.panel:nth-child(3) {
+  grid-column: 2;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: rgba(229, 231, 235, 0.9);
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+label {
+  font-size: 13px;
+  color: rgba(229, 231, 235, 0.85);
+}
+
+input, select {
+  background: #0b1220;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 10px;
+  color: #e5e7eb;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  background: #2563eb;
+  border: 0;
+  color: #fff;
+  font-weight: 700;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: rgba(229, 231, 235, 0.75);
+}
+
+.books {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.table {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 10px;
+  align-items: center;
+}
+
+.table:nth-of-type(2), .table:nth-of-type(3) {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.th {
+  font-size: 12px;
+  color: rgba(229, 231, 235, 0.65);
+}
+
+.td {
+  font-size: 14px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  padding: 10px 0;
+  color: rgba(229, 231, 235, 0.65);
+}
+
+.footer {
+  margin-top: 18px;
+  color: rgba(229, 231, 235, 0.6);
+  font-size: 12px;
+}
+

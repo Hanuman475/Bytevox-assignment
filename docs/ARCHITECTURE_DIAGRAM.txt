@@ -1,0 +1,17 @@
+ByteVox Simplified Exchange (High Level)
+
+[Frontend (React/Vite)]
+   |  POST /api/orders
+   |  GET  /api/orderbook
+   |  GET  /api/trades
+   |  GET  /api/stats
+   v
+[Express Backend (API)]  ---- CORS ----> (Frontend)
+   |
+   | uses
+   v
+[MatchingEngine (in-memory)]
+   - buyOrders[] / sellOrders[]
+   - matching & partial fills
+   - trades[] history
+
